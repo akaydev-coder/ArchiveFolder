@@ -23,6 +23,7 @@
 
 # Generated VM distributions and app-local binaries
 /ArchiveFolder-VM-Test-*.zip
+/ArchiveFolder-*-win10-x64.zip
 /vm-test/package/bin/
 /vm-test/package/*.log
 

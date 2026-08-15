@@ -1,4 +1,4 @@
-ArchiveFolder VM test (v41b - same-window archive navigation)
+ArchiveFolder 0.1.0 (Initial read-only release for Windows 10 x64)
 ============================================================
 
 Requirements:
@@ -7,6 +7,14 @@ Requirements:
 - No TC4Shell, QTTabBar, ExplorerPatcher, Windhawk or similar Explorer hooks
 - No Visual C++ installation is required; the needed x64 runtime DLLs are
   included app-local in the bin folder.
+
+Release status:
+- Initial stable read-only release
+- Tested primarily on Windows 10 22H2 (build 19045) x64
+- Archive creation and modification are not included yet
+- The binaries are not digitally signed
+- Installation is per-user and reversible through the included PowerShell
+  registration scripts
 
 When upgrading from v40a, run its unregister-user.ps1 first. v40a initially
 registered all 80 catalog entries; the clean removal is required to measure

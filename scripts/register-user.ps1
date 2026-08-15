@@ -212,7 +212,7 @@ Set-Item -Path $archiveCommandKey -Value `
 New-ItemProperty -Path $archiveCommandKey -Name 'DelegateExecute' `
     -Value $browseClsid -PropertyType String -Force | Out-Null
 
-# Windows 7 resolves an absolute ::{CLSID} parsing name only for a registered
+# Explorer resolves an absolute ::{CLSID} parsing name only for a registered
 # Desktop namespace root. Keep that root hidden; archive files remain the only
 # user-facing entry points.
 New-Item -Path $namespaceKey -Force | Out-Null

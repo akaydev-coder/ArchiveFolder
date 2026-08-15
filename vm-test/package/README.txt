@@ -1,4 +1,4 @@
-ArchiveFolder VM test (v41a - consolidated read-only milestone)
+ArchiveFolder VM test (v41b - same-window archive navigation)
 ============================================================
 
 Requirements:
@@ -26,8 +26,35 @@ associations behind.
    Expected:
    ArchiveFolder namespace registration is valid: ...\bin\ArchiveShell.dll
 
-New v41a consolidated regression
+New v41b focused regression
 ---------------------------
+
+v41b changes the archive DelegateExecute command from SBSP_NEWBROWSER to
+SBSP_SAMEBROWSER. Double-click and "Browse with ArchiveFolder" now ask the
+active Windows 10 Explorer browser to navigate the current window/tab instead
+of deliberately creating another Explorer window. Internal subdirectory
+navigation already used the same-window flag and remains unchanged.
+
+Focused test:
+1. Open a normal folder containing sample.7z, sample.zip, sample.cab and
+   sample.tar.gz in one Explorer window.
+2. Double-click sample.7z. The same Explorer window must show its contents;
+   no additional Explorer window may appear.
+3. Navigate Back and use "Browse with ArchiveFolder" on sample.zip. It must
+   again reuse the same window.
+4. Repeat with sample.cab and sample.tar.gz, including Back/Forward navigation.
+5. Enter and leave archive subdirectories. They must stay in the same window.
+6. With QTTabBar enabled, confirm its configured same-window/tab policy is
+   still respected and no duplicate native Explorer window appears.
+7. Briefly verify Open, Copy, Extract, Extract all and Test archive to exclude
+   regressions. Observe Explorer CPU and diagnostic.log for loops or crashes.
+
+SHOpenFolderAndSelectItems remains only a defensive fallback when Explorer does
+not provide an active IShellBrowser site. Normal registered double-click and
+context-menu invocations are expected to take the same-window path.
+
+Previous v41a consolidated regression
+--------------------------------------
 
 v41a consolidates the confirmed v40z read-only feature set. No new Explorer
 behavior is introduced. The automated integration suite is now fully green

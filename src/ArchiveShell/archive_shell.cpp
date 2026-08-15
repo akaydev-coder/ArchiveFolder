@@ -3425,7 +3425,7 @@ class BrowseCommand final : public IExecuteCommand,
     }
     if (browser != nullptr) {
       result = browser->BrowseObject(
-          target, static_cast<UINT>(SBSP_ABSOLUTE | SBSP_NEWBROWSER));
+          target, static_cast<UINT>(SBSP_ABSOLUTE | SBSP_SAMEBROWSER));
       browser->Release();
       Trace(L"BrowseCommand BrowseObject result=" +
             std::to_wstring(static_cast<long>(result)));

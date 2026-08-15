@@ -18,7 +18,7 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, wchar_t*, int) {
     return ERROR_FILE_NOT_FOUND;
   }
   // Keep namespace binding inside explorer.exe.  Calling
-  // SHOpenFolderAndSelectItems here causes Windows 7 to instantiate the shell
+  // SHOpenFolderAndSelectItems here can instantiate the shell
   // view in this short-lived launcher process.  A single composite parsing
   // name makes Explorer bind our CLSID first and then pass the archive path to
   // ArchiveFolder::ParseDisplayName, so native handlers such as CAB cannot win.

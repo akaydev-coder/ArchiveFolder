@@ -1,0 +1,4 @@
+LIBRARY "ArchiveShell"
+EXPORTS
+    DllCanUnloadNow PRIVATE
+    DllGetClassObject PRIVATE

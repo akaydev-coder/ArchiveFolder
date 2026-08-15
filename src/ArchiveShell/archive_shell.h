@@ -1,0 +1,44 @@
+#pragma once
+
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
+
+#include <Windows.h>
+
+namespace archivefolder::shell {
+
+inline constexpr CLSID CLSID_ArchiveFolder{
+    0x7d338e5a, 0x94d8, 0x4b82,
+    {0xa8, 0x86, 0x52, 0x57, 0xb5, 0xb9, 0xd4, 0x93}};
+
+inline constexpr CLSID CLSID_ArchiveFolderBrowseCommand{
+    0x64cfe446, 0x4b0e, 0x4cc7,
+    {0x9b, 0xe2, 0xd1, 0x76, 0x2c, 0x30, 0x1f, 0x91}};
+
+inline constexpr CLSID CLSID_ArchiveFolderIconHandler{
+    0x92c1b288, 0xb544, 0x49f7,
+    {0x9d, 0x08, 0xda, 0xb4, 0x6a, 0xb5, 0xa3, 0x11}};
+
+// Unregistered deterministic fixture class used only by ShellSmokeTest.
+inline constexpr CLSID CLSID_ArchiveFolderSmokeTest{
+    0xe5596564, 0xc40b, 0x4371,
+    {0x9e, 0x70, 0xef, 0xdd, 0xee, 0xd7, 0x82, 0x8b}};
+
+// Unregistered IPC fixture class configured only through ShellSmokeTest's
+// process environment. It must never be registered as a shell extension.
+inline constexpr CLSID CLSID_ArchiveFolderIpcSmokeTest{
+    0x3bb4d489, 0x1333, 0x4db1,
+    {0x98, 0xf6, 0x41, 0x29, 0xc3, 0x67, 0x87, 0x63}};
+
+// Unregistered fixture that exercises the controlled ArchiveHost launcher.
+inline constexpr CLSID CLSID_ArchiveFolderLaunchSmokeTest{
+    0xf12ee3af, 0xf21a, 0x4865,
+    {0xaa, 0xd5, 0x68, 0xfd, 0x94, 0xe1, 0xb7, 0x4d}};
+
+// Unregistered fixture for asynchronous IPersistFolder2 activation.
+inline constexpr CLSID CLSID_ArchiveFolderAsyncSmokeTest{
+    0x57841708, 0xd3bc, 0x46fd,
+    {0xb3, 0x9c, 0x31, 0x1b, 0xab, 0xd6, 0x86, 0x04}};
+
+}  // namespace archivefolder::shell

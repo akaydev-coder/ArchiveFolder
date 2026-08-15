@@ -1,0 +1,4 @@
+repository=https://github.com/google/brotli.git
+commit=028fb5a23661f123017c060daa546b55cf4bde29
+version=1.2.0
+archive_sha256=391CDD24BA8839CA179DDEBE860AE0950F72A2E8A38EDFC5E8AADBC60B78F2BE

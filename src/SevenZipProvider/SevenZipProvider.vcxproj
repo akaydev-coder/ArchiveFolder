@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><VCProjectVersion>17.0</VCProjectVersion><ProjectGuid>{ECE9145A-A9F5-49D6-840B-63768B236C34}</ProjectGuid><Keyword>Win32Proj</Keyword><RootNamespace>SevenZipProvider</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)'=='Debug'" Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)'=='Release'" Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><WholeProgramOptimization>true</WholeProgramOptimization><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>$(SolutionDir)artifacts\$(Configuration)\</OutDir><IntDir>$(SolutionDir)artifacts\obj\$(ProjectName)\$(Configuration)\</IntDir></PropertyGroup>
+  <ItemDefinitionGroup><ClCompile><WarningLevel>Level4</WarningLevel><TreatWarningAsError>true</TreatWarningAsError><LanguageStandard>stdcpp20</LanguageStandard><SDLCheck>true</SDLCheck><ConformanceMode>true</ConformanceMode><AdditionalIncludeDirectories>$(SolutionDir)src\ArchiveCore\include;$(SolutionDir)third_party\brotli\c\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile></ItemDefinitionGroup>
+  <ItemGroup><ClInclude Include="seven_zip_api.h" /><ClInclude Include="seven_zip_library.h" /></ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="seven_zip_library.cpp" />
+    <ClCompile Include="..\..\third_party\brotli\c\common\constants.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\common\context.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\common\dictionary.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\common\platform.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\common\shared_dictionary.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\common\transform.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\bit_reader.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\decode.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\huffman.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\prefix.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\state.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+    <ClCompile Include="..\..\third_party\brotli\c\dec\static_init.c"><CompileAs>CompileAsC</CompileAs><TreatWarningAsError>false</TreatWarningAsError></ClCompile>
+  </ItemGroup>
+  <ItemGroup><ProjectReference Include="..\ArchiveCore\ArchiveCore.vcxproj"><Project>{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}</Project></ProjectReference></ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

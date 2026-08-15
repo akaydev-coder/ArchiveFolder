@@ -1,0 +1,60 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveCore", "src\ArchiveCore\ArchiveCore.vcxproj", "{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SevenZipProvider", "src\SevenZipProvider\SevenZipProvider.vcxproj", "{ECE9145A-A9F5-49D6-840B-63768B236C34}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveHost", "src\ArchiveHost\ArchiveHost.vcxproj", "{834E5523-E29E-4C90-9254-F7E45E016DB6}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveShell", "src\ArchiveShell\ArchiveShell.vcxproj", "{29D36E8E-9E0E-46C7-B303-709415117B80}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ShellSmokeTest", "src\ShellSmokeTest\ShellSmokeTest.vcxproj", "{0B192A12-9167-43A8-A3A2-D2D6B531A648}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveSettings", "src\ArchiveSettings\ArchiveSettings.vcxproj", "{6D601222-7C76-4D9B-B91B-39DFDDC3154E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveCpl", "src\ArchiveCpl\ArchiveCpl.vcxproj", "{32CB04EE-99F0-40BC-8A3A-D60E5DDF310C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ArchiveLauncher", "src\ArchiveLauncher\ArchiveLauncher.vcxproj", "{503020A1-630D-4C1D-8167-C0E03F7792C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}.Debug|x64.ActiveCfg = Debug|x64
+		{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}.Debug|x64.Build.0 = Debug|x64
+		{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}.Release|x64.ActiveCfg = Release|x64
+		{604D15D7-6BD2-4E54-AF24-46F57E79A0E1}.Release|x64.Build.0 = Release|x64
+		{ECE9145A-A9F5-49D6-840B-63768B236C34}.Debug|x64.ActiveCfg = Debug|x64
+		{ECE9145A-A9F5-49D6-840B-63768B236C34}.Debug|x64.Build.0 = Debug|x64
+		{ECE9145A-A9F5-49D6-840B-63768B236C34}.Release|x64.ActiveCfg = Release|x64
+		{ECE9145A-A9F5-49D6-840B-63768B236C34}.Release|x64.Build.0 = Release|x64
+		{834E5523-E29E-4C90-9254-F7E45E016DB6}.Debug|x64.ActiveCfg = Debug|x64
+		{834E5523-E29E-4C90-9254-F7E45E016DB6}.Debug|x64.Build.0 = Debug|x64
+		{834E5523-E29E-4C90-9254-F7E45E016DB6}.Release|x64.ActiveCfg = Release|x64
+		{834E5523-E29E-4C90-9254-F7E45E016DB6}.Release|x64.Build.0 = Release|x64
+		{29D36E8E-9E0E-46C7-B303-709415117B80}.Debug|x64.ActiveCfg = Debug|x64
+		{29D36E8E-9E0E-46C7-B303-709415117B80}.Debug|x64.Build.0 = Debug|x64
+		{29D36E8E-9E0E-46C7-B303-709415117B80}.Release|x64.ActiveCfg = Release|x64
+		{29D36E8E-9E0E-46C7-B303-709415117B80}.Release|x64.Build.0 = Release|x64
+		{0B192A12-9167-43A8-A3A2-D2D6B531A648}.Debug|x64.ActiveCfg = Debug|x64
+		{0B192A12-9167-43A8-A3A2-D2D6B531A648}.Debug|x64.Build.0 = Debug|x64
+		{0B192A12-9167-43A8-A3A2-D2D6B531A648}.Release|x64.ActiveCfg = Release|x64
+		{0B192A12-9167-43A8-A3A2-D2D6B531A648}.Release|x64.Build.0 = Release|x64
+		{6D601222-7C76-4D9B-B91B-39DFDDC3154E}.Debug|x64.ActiveCfg = Debug|x64
+		{6D601222-7C76-4D9B-B91B-39DFDDC3154E}.Debug|x64.Build.0 = Debug|x64
+		{6D601222-7C76-4D9B-B91B-39DFDDC3154E}.Release|x64.ActiveCfg = Release|x64
+		{6D601222-7C76-4D9B-B91B-39DFDDC3154E}.Release|x64.Build.0 = Release|x64
+		{32CB04EE-99F0-40BC-8A3A-D60E5DDF310C}.Debug|x64.ActiveCfg = Debug|x64
+		{32CB04EE-99F0-40BC-8A3A-D60E5DDF310C}.Debug|x64.Build.0 = Debug|x64
+		{32CB04EE-99F0-40BC-8A3A-D60E5DDF310C}.Release|x64.ActiveCfg = Release|x64
+		{32CB04EE-99F0-40BC-8A3A-D60E5DDF310C}.Release|x64.Build.0 = Release|x64
+		{503020A1-630D-4C1D-8167-C0E03F7792C3}.Debug|x64.ActiveCfg = Debug|x64
+		{503020A1-630D-4C1D-8167-C0E03F7792C3}.Debug|x64.Build.0 = Debug|x64
+		{503020A1-630D-4C1D-8167-C0E03F7792C3}.Release|x64.ActiveCfg = Release|x64
+		{503020A1-630D-4C1D-8167-C0E03F7792C3}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

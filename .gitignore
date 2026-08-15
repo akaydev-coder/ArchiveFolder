@@ -1,0 +1,34 @@
+/.vs/
+/artifacts/
+/work/
+/.agents/
+/.codex/
+/**/*.user
+/**/*.VC.db
+/**/*.VC.VC.opendb
+/**/bin/
+/**/obj/
+
+# Local diagnostics and manual QA material
+/*.log
+/diagcollect.log
+/diagnostic-full.log
+/screenshots/
+/testguide.md
+/sample.cab
+/README.txt
+
+# Reference-only sources with incompatible or unresolved redistribution terms
+/MsCab063-Src/
+
+# Generated VM distributions and app-local binaries
+/ArchiveFolder-VM-Test-*.zip
+/vm-test/package/bin/
+/vm-test/package/*.log
+
+# PNG design exports are not consumed by the build; the ICO resources are.
+/Iconpack/*.png
+
+# Only the vendored Brotli decoder subset already tracked by the project is
+# required for TAR.BR support; the remaining upstream checkout is local input.
+/third_party/brotli/*
